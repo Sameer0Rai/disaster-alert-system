@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+
+# ML models
+*.h5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.ckpt
+
+# models folder
+backend/models/
+
+# Node
+node_modules/
+.next/
